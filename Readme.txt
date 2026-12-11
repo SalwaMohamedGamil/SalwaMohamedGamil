@@ -1,4 +1,4 @@
-#Salwa Mohamed
+# Salwa Mohamed
 
 4th-year Data Science student at the Faculty of Technology, Helwan University. I work on data analysis and machine learning, mostly in Python and SQL, and I like the part where the analysis turns into something usable: a dashboard, a small app, an API. I am looking for a data analyst role where I can take a dataset from messy to useful.
 
